@@ -3,7 +3,7 @@
   "devDependencies": {
     "autoprefixer": "^10.7.0",
     "lodash": ">=4.18.1",
-    "postcss": ">=8.5.33",
+    "postcss": ">=8.5.34",
     "postcss-cli": "^12.0.0"
   },
   "dependencies": {
