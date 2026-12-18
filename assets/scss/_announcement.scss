@@ -35,6 +35,7 @@ $banner-height:4rem;
   &__button-close {
     line-height: 1rem;
     align-self: flex-start;
+    color: $dark;
     i {
       rotate: 45deg;
     }
