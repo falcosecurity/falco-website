@@ -202,7 +202,7 @@ Putting it all together, the effective rule condition for this rule is:
 
 ### Replacing Exception Values
 
-It's possible to replace the entire list(s) of values tuples for specific exception(s) by following the [rules overriding syntax](/docs/reference/rules/overriding/) and specifying `exceptions: replace`. Here's an example:
+It's possible to replace the entire list(s) of values tuples for specific exception(s) by following the [rules overriding syntax](/docs/concepts/rules/overriding/) and specifying `exceptions: replace`. Here's an example:
 
 ```yaml
 - list: apt_files

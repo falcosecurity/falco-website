@@ -876,7 +876,7 @@ stdout_output:
   enabled: true
 ```
 
-For more details about this configuration, see [how to load and configure a plugin](/docs/plugins/usage#loading-plugins-in-falco).
+For more details about this configuration, see [how to load and configure a plugin](/docs/concepts/plugins/usage/#loading-plugins-in-falco).
 
 ## Rules
 

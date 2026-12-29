@@ -35,7 +35,7 @@ The tables below provide quick links for Falco packages hosted at [download.falc
 ### Container images {#images}
 
 {{% pageinfo color="primary" %}}
-For deployment instructions, refer to the [Deploy as a container](/docs/setup/containers/) or the [Deploy on Kubernetes](/docs/setup/kubernetes/) pages.
+For deployment instructions, refer to the [Deploy as a container](/docs/setup/container/) or the [Deploy on Kubernetes](/docs/setup/kubernetes/) pages.
 {{% /pageinfo %}}
 
 The tables below provide quick pull commands for Falco container images hosted at [Docker Hub](https://hub.docker.com/r/falcosecurity).

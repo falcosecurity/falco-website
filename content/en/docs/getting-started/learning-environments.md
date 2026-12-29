@@ -16,7 +16,7 @@ You can follow the official [Get Started!](https://minikube.sigs.k8s.io/docs/sta
 
 <a class="btn btn-primary" href="https://minikube.sigs.k8s.io/docs/start/" role="button" aria-label="View minikube Get Started! Guide">View minikube Get Started! Guide</a>
 
-**Note**: Ensure that you have [installed kubectl](/docs/getting-started/third-party/install-tools/#kubectl).
+**Note**: Ensure that you have [installed kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl).
 
 ### Falco with syscall source only
 
