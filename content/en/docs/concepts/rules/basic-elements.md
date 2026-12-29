@@ -93,7 +93,7 @@ Disallowed SSH Connection
 
 Note that it's not necessary that all fields are set in the specific event. As you can see in the example above if the connection happens outside a container the field `%container.image.repository` would not be set and `<NA>` is displayed instead.
 
-Outputs can also use the [transform operators](/docs/rules/conditions/#transform-operators) that are used in conditions. For example:
+Outputs can also use the [transform operators](/docs/concepts/rules/conditions/#transformers) that are used in conditions. For example:
 
 ```
 Disallowed SSH Connection 
